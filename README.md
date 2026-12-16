@@ -1,4 +1,4 @@
-# Weeknight
+# Weeknight (live check A)
 
 Weeknight is a small local-first meal-planning web app. It is also the default example codebase for
 [`eval-magic`](https://github.com/slowdini/eval-magic), with enough structure for realistic coding
